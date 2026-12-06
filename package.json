@@ -1,7 +1,7 @@
 {
   "name": "mopidy",
   "version": "1.3.0",
-  "description": "Client lib for controlling a Mopidy music server over a WebSocket",
+  "description": "JavaScript library for controlling Mopidy over a WebSocket, from web browsers and Node.js",
   "keywords": [
     "mopidy",
     "music",
