@@ -8,7 +8,7 @@ Mopidy.js is a JavaScript library for controlling a
 [Mopidy music server](https://www.mopidy.com/).
 
 The library makes
-[Mopidy's core API](https://docs.mopidy.com/en/latest/api/core/)
+[Mopidy's core API](https://docs.mopidy.com/stable/reference/core/)
 available from browsers and Node.js programs,
 using JSON-RPC over a WebSocket to communicate with Mopidy.
 
@@ -234,7 +234,7 @@ mopidy.on("state:online", () => {
 Any calls you make before the `state:online` event is emitted will fail with a
 `Mopidy.ConnectionError` error.
 
-All methods in [Mopidy's core API](https://docs.mopidy.com/en/latest/api/core/)
+All methods in [Mopidy's core API](https://docs.mopidy.com/stable/reference/core/)
 are available via Mopidy.js. For example, the
 `mopidy.core.PlaybackController.get_state()` Python method is available
 in JSON-RPC as `core.playback.get_state` and in Mopidy.js as

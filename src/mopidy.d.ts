@@ -165,7 +165,7 @@ declare namespace Mopidy {
     "websocket:outgoingMessage": any;
   }
 
-  // https://docs.mopidy.com/en/latest/api/models/
+  // https://docs.mopidy.com/stable/reference/models/
   namespace models {
     type ModelType = "album" | "artist" | "directory" | "playlist" | "track";
 
@@ -752,7 +752,7 @@ declare namespace Mopidy {
 
     // ----------------- CONTROLLERS -----------------
 
-    // https://docs.mopidy.com/en/latest/api/core/#tracklist-controller
+    // https://docs.mopidy.com/stable/reference/core/#mopidy.core.TracklistController
     interface TracklistController {
       /**
        * Add tracks to the tracklist.
@@ -1047,7 +1047,7 @@ declare namespace Mopidy {
       setSingle({ value }: { value: boolean }): Promise<void>;
     }
 
-    // https://docs.mopidy.com/en/latest/api/core/#playback-controller
+    // https://docs.mopidy.com/stable/reference/core/#mopidy.core.PlaybackController
     interface PlaybackController {
       /**
        * Play the given track, or if the given `tl_track` and `tlid` is None,
@@ -1139,13 +1139,13 @@ declare namespace Mopidy {
 
       /**
        * Set the playback state. See:
-       *  https://docs.mopidy.com/en/latest/api/core/#mopidy.core.PlaybackController.set_state
+       *  https://docs.mopidy.com/stable/reference/core/#mopidy.core.PlaybackController.set_state
        * for possible states and transitions
        */
       setState({ new_state }: { new_state: PlaybackState }): Promise<void>;
     }
 
-    // https://docs.mopidy.com/en/latest/api/core/#library-controller
+    // https://docs.mopidy.com/stable/reference/core/#mopidy.core.LibraryController
     interface LibraryController {
       /**
        * Browse directories and tracks at the given uri.
@@ -1270,7 +1270,7 @@ declare namespace Mopidy {
       }): Promise<{ [index: string]: models.Image[] }>;
     }
 
-    // https://docs.mopidy.com/en/latest/api/core/#playlists-controller
+    // https://docs.mopidy.com/stable/reference/core/#mopidy.core.PlaylistsController
     interface PlaylistsController {
       /**
        * Get the list of URI schemes that support playlists.
@@ -1378,7 +1378,7 @@ declare namespace Mopidy {
       }): Promise<boolean>;
     }
 
-    // https://docs.mopidy.com/en/latest/api/core/#mixer-controller
+    // https://docs.mopidy.com/stable/reference/core/#mopidy.core.MixerController
     interface MixerController {
       /**
        * Get mute state.
